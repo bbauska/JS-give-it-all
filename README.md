@@ -1,8 +1,27 @@
-# JS-give-it-all
-JS - give it all - frameworks, libraries and tools.
-
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h1>JavaScript - Give it All</h1>
+<h3 id="#toc">Table of Contents</h3>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<ol type="1">
+  <li><a href="#ch1">JavaScript</a></li>
+  <li><a href="#ch2">Frameworks for JavaScript</a></li>
+  <li><a href="#ch3">Libraries for JavaScript</a>
+    <ol type="1" start="3.1">
+	  <li><a href="ch3-1">Its libraries are used in a variety of ways.</a></li>
+	</ol>
+  </li>
+  <li><a href="#ch4">Some of the Best JavaScript Libraries</a></li>
+  <li><a href="#ch5">Applications written in JavaScript</a>
+    <ol type="1" start="5.1">
+	  <li><a href="ch5-1">Some of the most popular JS applications and implementations</a></li>
+	</ol>
+  </li>
+  <li><a href="#ch6">JavaScript’s Features</a></li>
+  <li><a href="#ch7">JavaScript’s Advantages and Disadvantages</a></li>
+  <li><a href="#ch8">JavaScript’s Limitations</a></li>
+  <li><a href="#ch9">Conclusion</a></li>
+</ul>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h1 id="ch1">1. JavaScript - Give it All</h1>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>JavaScript is a computer programming language that allows you to create dynamic web page 
 applications.</p>
@@ -36,7 +55,7 @@ allow you to:</p>
   <li>When certain events occur on a web page, code is executed.</li>
 </ol>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2>Frameworks for JavaScript</h2>
+<h2 id="ch2">2. Frameworks for JavaScript</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>It is a powerful scripting language that can be used for both frontend and backend development, as 
 well as testing websites and web applications.</p>
@@ -75,7 +94,7 @@ well as testing websites and web applications.</p>
   <li>Karma</li>
 </ol>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h2>Libraries for JavaScript</h2>
+<h2 id="ch3">3. Libraries for JavaScript</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>JavaScript libraries provide a wide range of functions, methods, and objects for doing useful 
 activities on a webpage or in a JS-based application.</p>
@@ -96,9 +115,8 @@ execute a specific activity, such as presenting a presentation.</p>
 <p>Its libraries are used to accomplish certain functions, each of which was built to fulfil a 
 specific need.</p>
 
-<p>Its libraries are used in a variety of ways.</p>
-
-
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h3 id="ch3-1">3.1 Its libraries are used in a variety of ways.</h3>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Maps and Charts for Data Visualization
 
@@ -132,15 +150,17 @@ To improve the user experience by making web pages more responsive and dynamic, 
   <li>Routing and navigation design
   <li>Debugging and logging
 
-<h3>Some of the Best JavaScript Libraries</h3>
-
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch4">4. Some of the Best JavaScript Libraries</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <li>jQueryjs
   <li>Underscore.js
   <li>D3.js
   <li>Glimmerjs
   <li>Fullpage.js
-  
-<h3>Applications written in JavaScript</h3>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch5">5. Applications written in JavaScript</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>JavaScript is the most extensively used programming language in the world of web development.</p>
 
 It boasts the world’s largest open-source package repository (npm).
@@ -148,9 +168,9 @@ It boasts the world’s largest open-source package repository (npm).
 Each and every type of software, including server code (Node.js), productivity apps, 3D games, robots, and IoT devices, use JS.
 
 The purpose of JS is to be able to write once and run anywhere.
-
-<h3>Some of the most popular JS applications and implementations</h3>
-
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h3 id="ch5-1">5.1 Some of the most popular JS applications and implementations</h3>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Web design and development
 
 It’s used to make a webpage dynamic and add interesting effects to pages such as rollovers, rollouts, and a variety of visuals.
@@ -237,7 +257,9 @@ It is a prominent player in cross-platform deployments and updates.
 
 As a result, It may be used to distribute and download applications in a variety of settings.
 
-<h2>JavaScript’s Features</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch6">6. JavaScript’s Features</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 1. Verifying the User’s Input
 
 It is useful when working with forms.
@@ -284,8 +306,9 @@ Despite the fact that It runs on all platforms, there may be occasions when we n
 
 When writing code that gives different results based on the browser, this can be handy.
 
-<h2>JavaScript’s Advantages and Disadvantages</h2>
-
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch7">7. JavaScript’s Advantages and Disadvantages</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Efficiency & Speed
 
 Because JavaScript is a ‘interpreted’ language, it takes less time to compile than other programming languages like Java.
@@ -332,7 +355,9 @@ Upgrades
 
 Since a few years after its inception, JavaScript has been delivering upgrades on an annual basis.
 
-<h2>JavaScript’s Limitations</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch8">8. JavaScript’s Limitations</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>There are some limitations to JavaScript, which are listed below:</p>
 
 <h3>Client-side</h3>
@@ -371,8 +396,11 @@ It only allows for a single level of inheritance, not several levels.
 
 This object-oriented language feature may be required by some programmes.
 
-<h3>Conclusion</h3>
-<p>This article describes JavaScript Framework, Best JavaScript Libraries, JavaScript Features And Applications developed using JavaScript.</p>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<h2 id="ch9">9. Conclusion</h2>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<p>This article describes JavaScript Framework, Best JavaScript Libraries, JavaScript Features 
+And Applications developed using JavaScript.</p>
 
 
 <p>Note: The information in this article is based solely on information found on the internet and does not come from any private sources.</p>
