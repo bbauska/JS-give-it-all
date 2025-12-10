@@ -21,7 +21,7 @@
   <li><a href="#ch9">Conclusion</a></li>
 </ul>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
-<h1 id="ch1">1. JavaScript - Give it All</h1>
+<h2 id="ch1">1. JavaScript - Give it All</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>JavaScript is a computer programming language that allows you to create dynamic web page 
 applications.</p>
@@ -78,7 +78,7 @@ well as testing websites and web applications.</p>
 
 <h3>Few Top Backend JavaScript Frameworks</h3>
 <ol>
-  <li>Node Js</li>
+  <li><a href="https://nodejs.org/en/">Node Js</a></li>
   <li>Express JS</li>
   <li>Next JS</li>
   <li>Spring boot</li>
@@ -88,7 +88,7 @@ well as testing websites and web applications.</p>
 <h3>Few Top Testing Javascript Frameworks</h3>
 <ol>
   <li>Mocha Js</li>
-  <li>Jasmine</li>
+  <li><a href="https://jasmine.github.io/">Jasmine</a></li>
   <li>Jest</li>
   <li>Nightwatch Js</li>
   <li>Karma</li>
@@ -119,28 +119,40 @@ specific need.</p>
 <h3 id="ch3-1">3.1 Its libraries are used in a variety of ways.</h3>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Maps and Charts for Data Visualization
-
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Users need data visualization in apps to see statistics clearly in the admin panel, dashboards, performance metrics, and other areas.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Manipulation of the DOM (Document Object Model)
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 It represents a web page (a document) as objects and nodes that may be changed with JS.
 
 You can alter the text, appearance, and structure of the document.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Database
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 To read, produce, delete, update, and sort data, effective database management is required.
 
-You may also run complex queries, build tables automatically, synchronise and validate data, and much more.
+You may also run complex queries, build tables automatically, synchronise and validate data, and 
+much more.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Forms
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-Form validation, synchronization, handling, conditional capabilities, field controls, altering layouts, and more can all be simplified with JS frameworks.
+Form validation, synchronization, handling, conditional capabilities, field controls, altering 
+layouts, and more can all be simplified with JS frameworks.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 The Components of a User Interface
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-To improve the user experience by making web pages more responsive and dynamic, lowering the amount of DOM operations, and improving page performance, among other things.
+To improve the user experience by making web pages more responsive and dynamic, lowering the amount 
+of DOM operations, and improving page performance, among other things.
+
 <ol>
   <li>Making your own dialogue box</li>
   <li>Changing platforms
@@ -165,27 +177,36 @@ To improve the user experience by making web pages more responsive and dynamic, 
 
 It boasts the world’s largest open-source package repository (npm).
 
-Each and every type of software, including server code (Node.js), productivity apps, 3D games, robots, and IoT devices, use JS.
+Each and every type of software, including server code (Node.js), productivity apps, 3D games, 
+robots, and IoT devices, use JS.
 
 The purpose of JS is to be able to write once and run anywhere.
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h3 id="ch5-1">5.1 Some of the most popular JS applications and implementations</h3>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Web design and development
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-It’s used to make a webpage dynamic and add interesting effects to pages such as rollovers, rollouts, and a variety of visuals.
+It’s used to make a webpage dynamic and add interesting effects to pages such as rollovers, 
+rollouts, and a variety of visuals.
 
 It is mostly utilised for validation purposes by all websites.
 
-It also allows external programmes such as PDF documents, running widgets, and flash apps, among other things.
+It also allows external programmes such as PDF documents, running widgets, and flash apps, among 
+other things.
 
-It can also insert content into a document anytime the user requests it, without having to reload the page entirely.
+It can also insert content into a document anytime the user requests it, without having to reload 
+the page entirely.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Applications for the Web
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 It gained the capacity to construct complex web apps like browsers and personal computers improved.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Take a look at Google Maps, for example.
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 In Google Maps, all you have to do to explore a map is click and drag with your mouse.
 
@@ -193,7 +214,9 @@ The less detailed area of the map will appear first, followed by the rest of the
 
 Behind the scenes, JS is responsible for this.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Presentations
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 The creation of presentations as web pages is frequent usage of JS.
 
@@ -201,27 +224,39 @@ If you’re comfortable with HTML and CSS, you can do this quickly with the Reve
 
 Reveal.js uses HTML to produce some of the most attractive and interactive presentations.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Inserting nested slides is simple.
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-Even if the user is not familiar with programming, they can easily create a website with the help of the internet.
+Even if the user is not familiar with programming, they can easily create a website with the help 
+of the internet.
 
-These presentations are touch-friendly and operate well on smartphones, tablets, and other mobile devices.
+These presentations are touch-friendly and operate well on smartphones, tablets, and other mobile 
+devices.
 
-All of this is complemented by a variety of transition styles, themes, and slide backgrounds provided by JavaScript.
+All of this is complemented by a variety of transition styles, themes, and slide backgrounds 
+provided by JavaScript.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Applications for the Server
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 It made its journey from the browser to the server with the introduction of Node.js a few years ago.
 
-Since then, prominent corporations such as Wal-Mart have adopted Node as a critical component of their back-end architecture.
+Since then, prominent corporations such as Wal-Mart have adopted Node as a critical component of 
+their back-end architecture.
 
-It makes use of event-driven, lightweight, and efficient programmes that are distributed among platforms using a server.
+It makes use of event-driven, lightweight, and efficient programmes that are distributed among 
+platforms using a server.
 
 To handle HTTP requests and generate content, Javascript is employed.
 
-When creating dense apps in JavaScript on the client, the logic can also be written in JavaScript on the server, allowing for cognitive jumps from one language to the other.
+When creating dense apps in JavaScript on the client, the logic can also be written in JavaScript 
+on the server, allowing for cognitive jumps from one language to the other.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Games
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 While the browser has never been a typical gaming platform, it has recently gotten more capable.
 
@@ -237,7 +272,9 @@ A user can create a Stage, which will render the display list to the canvas spec
 
 In Ease JS, sprites are 2D bitmaps that are rendered directly to render the transformation target.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Apps for mobile devices
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Building an application for non-web contexts is one of the most powerful things you can do with this.
 
@@ -245,7 +282,8 @@ The most prevalent method of accessing the internet is currently through mobile 
 
 This means that all of the websites should be mobile-friendly.
 
-Apple and Android, the two most popular mobile operating systems, are built using two separate languages.
+Apple and Android, the two most popular mobile operating systems, are built using two separate 
+languages.
 
 It should be feasible to write once and have it work on both of these devices’ platforms.
 
@@ -296,13 +334,15 @@ They can also be incorporated into any other JavaScript-based script, such as HT
 
 JavaScript includes a number of useful tools for creating dynamic HTML content on the web.
 
-It lets us to add text, links, photos, tables, and other elements to a page after an event (for example, a mouse click).
+It lets us to add text, links, photos, tables, and other elements to a page after an event (for 
+example, a mouse click).
 
 6. Identifying the User’s Browser and Operating System
 
 It is quite good at recognising the browser and operating system used by the user.
 
-Despite the fact that It runs on all platforms, there may be occasions when we need to access the user’s browser.
+Despite the fact that It runs on all platforms, there may be occasions when we need to access the 
+user’s browser.
 
 When writing code that gives different results based on the browser, this can be handy.
 
@@ -310,38 +350,53 @@ When writing code that gives different results based on the browser, this can be
 <h2 id="ch7">7. JavaScript’s Advantages and Disadvantages</h2>
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Efficiency & Speed
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 Because JavaScript is a ‘interpreted’ language, it takes less time to compile than other programming languages like Java.
 
-It is a client-side script that eliminates the time spent connecting to the server, allowing programmes to run faster.
+It is a client-side script that eliminates the time spent connecting to the server, allowing 
+programmes to run faster.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Simplicity
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 It is simple to learn and understand.
 
 The framework is straightforward for both consumers and developers.
 
-It’s also simple to implement, saving web developers a lot of time and money when creating dynamic content.
+It’s also simple to implement, saving web developers a lot of time and money when creating dynamic 
+content.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Popularity
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 It is practically everywhere because it is supported by all modern browsers.
 
 Google, Amazon, PayPal, and other well-known organisations all use JavaScript as a tool.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Interoperability
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-Because JavaScript works well with other programming languages, many developers use it to create a variety of applications.
+Because JavaScript works well with other programming languages, many developers use it to create a 
+variety of applications.
 
 We can put it on any website or in a script written in another computer language.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Development of User Interfaces
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
-JavaScript keeps Netscape’s original goals alive by continuing to provide users with powerful interfaces and reactive tools to improve their experience.
+JavaScript keeps Netscape’s original goals alive by continuing to provide users with powerful 
+interfaces and reactive tools to improve their experience.
 
 JavaScript’s features include drag and drop, sliders, and other mouse events, to name a few.
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 Versatility
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 JavaScript can now be used for both front-end and back-end development.
 
@@ -357,10 +412,12 @@ Since a few years after its inception, JavaScript has been delivering upgrades o
 
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h2 id="ch8">8. JavaScript’s Limitations</h2>
-<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <p>There are some limitations to JavaScript, which are listed below:</p>
 
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <h3>Client-side</h3>
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 
 The reading and writing of files is not possible with JavaScript.
 
@@ -374,7 +431,8 @@ Because the JavaScript code is visible to the user, it could be used maliciously
 
 Using the source code without authentication is one of these methods.
 
-Furthermore, it is relatively simple to insert code into the site that undermines the security of data transmitted over the internet.
+Furthermore, it is relatively simple to insert code into the site that undermines the security of 
+data transmitted over the internet.
 
 2. Browser Compatibility
 
@@ -386,7 +444,8 @@ Some new functions aren’t supported by earlier browsers, so we’ll need to ve
 
 3. Inadequate Debugging Capabilities
 
-Although some HTML editors have debugging capabilities, they are not as effective as other editors such as C/C++ editors.
+Although some HTML editors have debugging capabilities, they are not as effective as other editors 
+such as C/C++ editors.
 
 It’s also tough for the developer to notice the problem because the browser doesn’t show any errors.
 
@@ -403,12 +462,14 @@ This object-oriented language feature may be required by some programmes.
 And Applications developed using JavaScript.</p>
 
 
-<p>Note: The information in this article is based solely on information found on the internet and does not come from any private sources.</p>
+<p>Note: The information in this article is based solely on information found on the internet and 
+does not come from any private sources.</p>
 
 CategoriesJavaScript
 Tags: Angular JS, CSS, EmberJS, Express JS, HTML, JavaScript, Next JS, NodeJs, React JS, Spring 
 Boot, VueJS
 
 
-<a href="https://realvasi.com/top-7-best-examples-of-common-private-apis/">Top 7 Examples of Common and Private API(APIs)</a>
+<a href="https://realvasi.com/top-7-best-examples-of-common-private-apis/">Top 7 Examples of Common 
+and Private API(APIs)</a>
 
